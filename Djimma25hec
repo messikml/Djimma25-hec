@@ -1,0 +1,730 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.939182,
+          8.464834
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "xaayituu gamteessa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0001",
+        "Area (ha)": "0.5",
+        "Latitude": 8.464834,
+        "Longitude": 35.939182
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.838736,
+          8.456187
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Addunyee gidiraa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0002",
+        "Area (ha)": "0.33",
+        "Latitude": 8.456187,
+        "Longitude": 35.838736
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.958056,
+          8.455286
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "habtaamu gidiraa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0003",
+        "Area (ha)": "0.5",
+        "Latitude": 8.455286,
+        "Longitude": 35.958056
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.970845,
+          8.454278
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "maqoyyaaa gidiraa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0004",
+        "Area (ha)": "1.5",
+        "Latitude": 8.454278,
+        "Longitude": 35.970845
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.905713,
+          8.449044
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Gidiraa tooboo",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0005",
+        "Area (ha)": "2",
+        "Latitude": 8.449044,
+        "Longitude": 35.905713
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.885569,
+          8.468566
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Gammachuu gidiraa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0006",
+        "Area (ha)": "0.5",
+        "Latitude": 8.468566,
+        "Longitude": 35.885569
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.068737,
+          8.423091
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "tsaggaayee gaashuu 2ffa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0007",
+        "Area (ha)": "2",
+        "Latitude": 8.423091,
+        "Longitude": 36.068737
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.897305,
+          8.455525
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "warquu gizaachoo",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0008",
+        "Area (ha)": "1.25",
+        "Latitude": 8.455525,
+        "Longitude": 35.897305
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.977004,
+          8.459054
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Haqqaanee Kaasayee coffee 1",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0009",
+        "Area (ha)": "1",
+        "Latitude": 8.459054,
+        "Longitude": 35.977004
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.965774,
+          8.471473
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "habtaamu mokkonno",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0010",
+        "Area (ha)": "1",
+        "Latitude": 8.471473,
+        "Longitude": 35.965774
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.996858,
+          8.444124
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "wandimmuu mokonnon",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0011",
+        "Area (ha)": "2",
+        "Latitude": 8.444124,
+        "Longitude": 35.996858
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.887086,
+          8.455349
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Fiqaaduu nagawo",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0012",
+        "Area (ha)": "0.68",
+        "Latitude": 8.455349,
+        "Longitude": 35.887086
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.273649,
+          8.454131
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Addunyee mokkonnon",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0013",
+        "Area (ha)": "0.68",
+        "Latitude": 8.454131,
+        "Longitude": 36.273649
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.803631,
+          8.471431
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Taaffasaa Abdiisaa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0014",
+        "Area (ha)": "1",
+        "Latitude": 8.471431,
+        "Longitude": 35.803631
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.070195,
+          8.438496
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Kennasaa Gannetti",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0015",
+        "Area (ha)": "0.5",
+        "Latitude": 8.438496,
+        "Longitude": 36.070195
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.876858,
+          8.442211
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "miskuu qanno",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0016",
+        "Area (ha)": "0.5",
+        "Latitude": 8.442211,
+        "Longitude": 35.876858
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.958003,
+          8.588447
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "malkaamuu boggaalaa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0017",
+        "Area (ha)": "0.5",
+        "Latitude": 8.588447,
+        "Longitude": 35.958003
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.022816,
+          8.488669
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "siisaay f/mariyaam",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0018",
+        "Area (ha)": "0.5",
+        "Latitude": 8.488669,
+        "Longitude": 36.022816
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.110033,
+          8.507561
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Birhaan caannee",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0019",
+        "Area (ha)": "0.68",
+        "Latitude": 8.507561,
+        "Longitude": 36.110033
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.133053,
+          8.424591
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "geetuu baaruu",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0020",
+        "Area (ha)": "1",
+        "Latitude": 8.424591,
+        "Longitude": 36.133053
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.036746,
+          8.592051
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Buzunaa Dibaaba",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0021",
+        "Area (ha)": "0.5",
+        "Latitude": 8.592051,
+        "Longitude": 36.036746
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.864771,
+          8.445148
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Musxafaa dahud",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0022",
+        "Area (ha)": "0.5",
+        "Latitude": 8.445148,
+        "Longitude": 35.864771
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.969759,
+          8.436319
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Suleeman dahud",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0023",
+        "Area (ha)": "0.5",
+        "Latitude": 8.436319,
+        "Longitude": 35.969759
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.173337,
+          8.399806
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "muluu ittaanaa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0024",
+        "Area (ha)": "0.25",
+        "Latitude": 8.399806,
+        "Longitude": 36.173337
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.068991,
+          8.450541
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "taaddaluu ittaanaa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0025",
+        "Area (ha)": "1",
+        "Latitude": 8.450541,
+        "Longitude": 36.068991
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.002594,
+          8.469313
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Alamii ittaanaa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0026",
+        "Area (ha)": "1",
+        "Latitude": 8.469313,
+        "Longitude": 36.002594
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.948889,
+          8.476097
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "mitikkuu yaadasaa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0027",
+        "Area (ha)": "1",
+        "Latitude": 8.476097,
+        "Longitude": 35.948889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.191333,
+          8.490232
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Kamaal firrisaa",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0028",
+        "Area (ha)": "0.68",
+        "Latitude": 8.490232,
+        "Longitude": 36.191333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.085451,
+          8.435416
+        ]
+      },
+      "properties": {
+        "Country": "ET",
+        "Batch": "MAF BUSSINESS GROUP",
+        "Producer Name": "Ababiya Abagojam",
+        "Supplier": "Kindu Worke Coffee Supplier",
+        "Region": "Oromia",
+        "Zone": "Jimma/Illubabor",
+        "District": "Durani",
+        "Comodity": "Coffee",
+        "Variety": "arabica",
+        "Producer Code": "KD-0029",
+        "Area (ha)": "1.25",
+        "Latitude": 8.435416,
+        "Longitude": 36.085451
+      }
+    }
+  ]
+}
